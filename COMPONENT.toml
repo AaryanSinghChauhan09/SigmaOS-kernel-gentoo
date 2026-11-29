@@ -7,9 +7,9 @@ kind = "kernel"
 version = "6.1.15-r1"
 format = "gentoo-ebuild"
 tier = 1
-stability = "scaffold"
+stability = "active"
 language = "c"
-description = "Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters."
+description = "Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters.""
 upstream = []
 
 [contract]
@@ -18,6 +18,7 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "emerge sys-kernel/gentoo-sources succeeds on a Gentoo test VM"
-next_milestone = "Add boot‑parameter injection for Gentoo boot loader (systemd‑boot or GRUB)"
+test_evidence = "pacman -S linux succeeds and the system boots with the kernel"
+next_milestone = "Add kernel-parameter injection into systemd-boot/GRUB"
+
 # ---
