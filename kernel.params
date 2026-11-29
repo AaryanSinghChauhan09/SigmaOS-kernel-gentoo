@@ -1,0 +1,2 @@
+# SigmaOS kernel boot parameters for Gentoo
+root=UUID=__ROOT_UUID__ ro quiet splash
