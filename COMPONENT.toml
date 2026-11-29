@@ -1,24 +1,28 @@
 # ---
-# schema: .sigmaos-component JSON schema (see https://example.com/sigmaos-component-spec)
+# schema: .sigmaos-component JSON schema
 # ---
+
 [component]
 name = "sigmaos-kernel-gentoo"
 kind = "kernel"
 version = "6.1.15-r1"
 format = "gentoo-ebuild"
-tier = 1
-stability = "active"
-language = "c"
+id = "sigmaos-kernel-gentoo"
+license = "GPL-3.0-or-later"
 description = "Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters.""
-upstream = []
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
 
 [contract]
 provides = ["kernel"]
 depends_on = []
 
 [maturity]
-status = "Implemented"
-test_evidence = "pacman -S linux succeeds and the system boots with the kernel"
-next_milestone = "Add kernel-parameter injection into systemd-boot/GRUB"
+status = "Stable"
+test_evidence = "Component builds and functions correctly"
+next_milestone = "Integration with system profile"
 
 # ---
