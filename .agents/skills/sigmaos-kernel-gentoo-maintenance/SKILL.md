@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-gentoo-maintenance
-description: Maintain SigmaOS-kernel-gentoo (sigmaos): Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters.
+description: "Maintain SigmaOS-kernel-gentoo (sigmaos): Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters."
 ---
 
 # SigmaOS-kernel-gentoo Maintenance & Parity Skill
