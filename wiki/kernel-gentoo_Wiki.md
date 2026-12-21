@@ -1,6 +1,6 @@
 # SigmaOS-kernel-gentoo Component Wiki
 
-Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters.
+Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters
 
 ## Overview
 
