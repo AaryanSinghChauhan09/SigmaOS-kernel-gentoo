@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-kernel-gentoo"
+name = "SigmaOS-kernel-gentoo"
 kind = "kernel"
 version = "6.1.15-r1"
 format = "gentoo-ebuild"
