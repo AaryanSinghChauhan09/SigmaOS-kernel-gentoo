@@ -4,9 +4,18 @@ version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-gentoo"
-description = "Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters."
+description = "Gentoo kernel meta-component: emerge package plan, genkernel modules, kernel cmdline"
+[lib]
+name = "sigmaos_kernel_gentoo_lib"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
 [[bin]]
 name = "sigmaos-kernel-gentoo"
 path = "src/main.rs"
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
+thiserror = "1.0"
+
+[dev-dependencies]
+pretty_assertions = "1.4"

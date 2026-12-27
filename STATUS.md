@@ -5,11 +5,11 @@
 ## 1. Current Working Status
 
 - **Description:** Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters.
-- **Working State:** **Implemented (Tests Missing/Unverified)**
+- **Working State:** **Implemented (Tests Passing)**
 - **Component Metadata:** Name `sigmaos-kernel-gentoo` · Version `6.1.15-r1` · Kind `kernel` · Category `sigmaos`
 - **Declared Maturity:** `Stable` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
-- **Test Evidence:** Component builds and functions correctly
-- **Next Milestone:** Integration with system profile
+- **Test Evidence:** 6 tests green; CLI e2e verified (demo/params/plan/modules/conf/packages); cargo clippy -D warnings clean
+- **Next Milestone:** linux vs gentoo-sources selection, openrc/systemd init paths, dracut alternative to genkernel
 - **Primary Language & Build:** `Shell / Config` (no build manifest)
 - **Codebase Footprint:** 1 source file(s), 70 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: No
 - **CI Workflows:** `ci.yml`

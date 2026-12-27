@@ -10,7 +10,7 @@ format = "gentoo-ebuild"
 id = "sigmaos-kernel-gentoo"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters."
+description = "Gentoo kernel meta-component: emerge package plan, genkernel modules, kernel cmdline"
 
 [component.metadata]
 category = "sigmaos"
@@ -18,12 +18,12 @@ branch = "main"
 docs = "github-wiki"
 
 [contract]
-provides = ["kernel"]
+provides = ["kernel", "gentoo-kernel-profile", "genkernel-plan", "kernel-cmdline"]
 depends_on = []
 
 [maturity]
-status = "Stable"
-test_evidence = "Component builds and functions correctly"
-next_milestone = "Integration with system profile"
+status = "Beta"
+test_evidence = "6 tests green; CLI e2e verified (demo/params/plan/modules/conf/packages)"
+next_milestone = "kernel flavors (linux vs gentoo-sources), openrc/systemd init paths, dracut alternative"
 
 # ---
