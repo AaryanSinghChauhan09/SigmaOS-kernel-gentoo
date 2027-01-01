@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Gentoo kernel meta-component: emerge package plan, genkernel modules, kernel cmdline
- Gentoo kernel meta-component: emerge package plan, genkernel modules, kernel cmdline
+ SigmaOS component: Gentoo kernel meta-component: emerge package plan, genkernel modules, kernel cmdline
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
