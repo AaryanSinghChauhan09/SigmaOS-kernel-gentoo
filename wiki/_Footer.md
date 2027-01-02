@@ -1,0 +1,1 @@
+**SigmaOS-kernel-gentoo** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-gentoo) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-gentoo/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
