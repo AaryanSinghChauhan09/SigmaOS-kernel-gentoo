@@ -1,6 +1,7 @@
 ## SigmaOS-kernel-gentoo
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kernel-gentoo — Development Plan
 - [kernel-gentoo_Wiki](kernel-gentoo_Wiki.md) — SigmaOS-kernel-gentoo Component Wiki
 
 ## Fleet
